@@ -138,9 +138,11 @@ const BlogArticle = () => {
               <div className="article-tags">
                 <Tag size={18} />
                 <div className="tags-list">
-                  {article.tags.map((tag, index) => (
-                    <span key={index} className="tag-item">#{tag}</span>
-                  ))}
+                  <span className="tag-item">#recherche d'emploi</span>
+                  <span className="tag-item">#stratégies</span>
+                  <span className="tag-item">#conseils carrière</span>
+                  <span className="tag-item">#marché du travail</span>
+                  <span className="tag-item">#réseautage</span>
                 </div>
               </div>
 
