@@ -15,7 +15,7 @@ const Footer = () => {
               <span className="footer-logo-text">TrouveTonJob</span>
             </div>
             <p className="footer-description">
-              Des conseils pratiques et des stratégies éprouvées pour accélérer votre recherche d'emploi.
+              Des conseils, des stratégies éprouvées pour accélérer votre recherche d'emploi! :) 
             </p>
           </div>
 
@@ -39,7 +39,7 @@ const Footer = () => {
           </div>
 
           <div className="footer-section">
-            <h3 className="footer-title">Suivez-nous</h3>
+            <h3 className="footer-title">Follow nous!</h3>
             <div className="footer-social">
               <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LinkedIn">
                 <Linkedin size={22} />

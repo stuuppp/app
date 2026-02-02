@@ -132,7 +132,7 @@ const BlogArticle = () => {
 
               <div className="article-conclusion">
                 <h2 className="section-heading">Conclusion</h2>
-                <p className="section-paragraph">Trouver un travail dans un marché compliqué demande de la méthode, de la persévérance et une approche stratégique. En combinant ces 7 stratégies et en restant proactif, vous maximisez considérablement vos chances de succès. Rappelez-vous : ce n'est pas une question de chance, mais d'approche et de constance.</p>
+                <p className="section-paragraph">Trouver un travail dans un marché compliqué demande de la méthode, de la persévérance et une approche stratégique. En combinant ces 7 stratégies et en restant proactif, vous maximisez considérablement vos chances de succès. Rappelez-vous : ce n'est pas une question de chance, mais d'approche et de constance!</p>
               </div>
 
               <div className="article-tags">
@@ -164,7 +164,7 @@ const BlogArticle = () => {
                   <div className="author-info">
                     <p className="author-name">{article.author}</p>
                     <p className="author-bio">
-                      Experte en stratégies de recherche d'emploi et reconversion professionnelle.
+                      Consultante en stratégies de recherche d'emploi et reconversion professionnelle.
                     </p>
                   </div>
                 </div>

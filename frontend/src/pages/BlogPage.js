@@ -10,7 +10,7 @@ const BlogPage = () => {
     <>
       <Helmet>
         <title>Blog - TrouveTonJob</title>
-        <meta name="description" content="Découvrez tous nos articles sur la recherche d'emploi : stratégies, conseils pratiques et astuces pour réussir votre recherche même dans un marché difficile." />
+        <meta name="description" content="Découvrez tous nos articles sur la recherche d'emploi : stratégies, conseils pratiques et astuces pour réussir votre recherche même dans un marché difficile!" />
         <meta property="og:title" content="Blog - TrouveTonJob" />
         <meta property="og:description" content="Articles et conseils pour trouver un emploi rapidement" />
         <meta property="og:type" content="website" />

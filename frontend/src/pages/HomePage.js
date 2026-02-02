@@ -27,7 +27,7 @@ const HomePage = () => {
               </h1>
               <p className="hero-description">
                 Des stratégies concrètes, des conseils actionnables et des astuces éprouvées 
-                pour accélérer votre recherche d'emploi et décrocher le poste que vous méritez.
+                pour accélérer votre recherche d'emploi et décrocher le poste que vous méritez!
               </p>
               <div className="hero-cta">
                 <Link to="/blog" className="cta-button cta-primary">
